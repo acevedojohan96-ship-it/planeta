@@ -1,0 +1,215 @@
+@import url('https://fonts.googleapis.com/css2?family=Smooch+Sans:wght@100..900&display=swap');
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+     font-family: "Smooch Sans", sans-serif;
+}
+
+header{
+    width: 100%;
+    height: 100vh;
+    background: url("../img/galaxia.jpg");
+    background-size: cover;
+}
+
+header nav{
+    width: 100%;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 15%;
+
+}
+
+header nav #logo img{
+    width: 200px;
+
+}
+
+header nav ul a{
+    margin: 0 10px;
+    color: #666;
+    text-decoration: none;
+    font-weight: 600;
+    border-bottom: 2px solid transparent;
+    padding: 20px 0;
+    font-size: 20px;
+
+}
+
+header nav ul a:hover{
+    color: #92dce5;
+    border-bottom: 2px solid ;
+}
+
+header #hero{
+    width: 100%;
+    padding: 15% 10%;
+
+}
+
+header #hero h2{
+    font-size: 30px;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+header #hero h1{
+    font-size: 56px;
+    color: #fefcff;
+    margin-bottom: 15px;
+}
+
+header #hero hr{
+    width: 300px;
+    border-color: #00ffd5;
+    margin-bottom: 45px;
+}
+
+header #hero a{
+    background:rgb(9, 124, 124);
+    color: #000000;
+    padding: 20px 20px;
+    text-decoration:none;
+    border-radius: 10px;
+    border: 1px solid rgb(255, 255, 255);
+    transition: .5s;
+
+
+}
+
+main{
+    width: 100%;
+    position: relative;
+}
+
+main #servicios{
+    width: 100%;
+    padding: 0 10%;
+    background: transparent;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: -110px;
+}
+
+#servicios .servicio{
+    width: 30%;
+    background: #585557;
+    padding: 30px 4px;
+    margin: 0 10px;
+    text-align: center;
+    border: 1px solid rgb(255, 255, 255);
+    transition: .5s;
+
+}
+
+#servicios .servicio:hover{
+     background: #000000;
+     border-radius: 10px;
+     transform: scale(0.9);
+}
+
+#servicios .servicio:hover i,
+#servicios .servicio:hover h2,
+#servicios .servicio:hover p,
+#servicios .servicio:hover a{
+    color: #ffffff;
+}
+
+.servicio   i{
+    color: #051c3e;
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.servicio h2{
+    font-size: 30px;
+    color: #000000;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+.servicio a{
+    color: #ffffff;
+    text-decoration: none;
+    padding:  20px;
+    display: inline-block;
+}
+
+
+#nosotros{
+    width: 100%;
+    padding: 70px 10% 70px;
+    background: #000000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#nosotros #foto{
+    width: 45%;
+}
+
+#nosotros #foto img{
+    width: 100%;
+    
+}
+
+
+#nosotros #info{
+    width: 55%;
+    padding: 0 30px;
+}
+
+#nosotros #info h2{
+    font-size: 50px;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+#nosotros #info p{
+    font-size: 18px;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+#nosotros #info li{
+    font-size: 18px;
+    color: #fff;
+    margin-bottom: 20px;
+    list-style: none;
+}
+
+#nosotros #info a{
+    background: #fff;
+    color: #000000;
+    padding: 18px 60px;
+    text-decoration: none;
+    border-radius: 10px;
+    display: inline-block;
+    margin-top: 10%;
+
+}
+
+footer{
+    width: 100%;
+    padding: 40px 10%;
+    background: #0A122A;
+    color:#666;
+    text-align: center;
+}
+
+footer i{
+    color: #ffffff;
+    font-size: 30px;
+    margin: 0 10px;
+
+}
+
+footer hr{
+    margin: 30px;
+}
